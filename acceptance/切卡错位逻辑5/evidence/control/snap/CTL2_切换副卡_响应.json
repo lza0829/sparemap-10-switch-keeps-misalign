@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-02T21:25:23Z",
+  "phase": "对照-介质切换",
+  "note": "无错位对照：主→副",
+  "request": {
+    "method": "POST",
+    "path": "/介质/切换",
+    "body": {
+      "media_id": 2
+    }
+  },
+  "status": 200,
+  "data": {
+    "id": 2,
+    "name": "副卡",
+    "data_count": 8,
+    "spare_count": 3,
+    "active": "是",
+    "frozen": "否"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "captured_at": "2026-12-02T21:25:28Z",
+  "phase": "M5b-短串读出核对",
+  "note": "",
+  "request": {
+    "method": "POST",
+    "path": "/读写/读出",
+    "body": {
+      "lba": 0
+    }
+  },
+  "status": 200,
+  "data": {
+    "media_id": 2,
+    "lba": 0,
+    "phys_no": 0,
+    "generation": 1,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "短串A1",
+    "wear": 1,
+    "soft_hits": 0
+  }
+}

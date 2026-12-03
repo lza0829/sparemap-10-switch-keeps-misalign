@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-02T21:25:27Z",
+  "phase": "M2-切前确认主卡在途",
+  "note": "切前确认：在途必须含逻辑号5错位",
+  "request": {
+    "method": "GET",
+    "path": "/在途",
+    "body": null
+  },
+  "status": 200,
+  "data": [
+    {
+      "id": 6,
+      "media_id": 1,
+      "lba": 5,
+      "phys_no": 13,
+      "generation": 2,
+      "align": "错位"
+    }
+  ]
+}

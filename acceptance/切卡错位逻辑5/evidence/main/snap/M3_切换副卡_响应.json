@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-02T21:25:27Z",
+  "phase": "M3-介质切换主→副",
+  "note": "介质页把当前卡切到副卡",
+  "request": {
+    "method": "POST",
+    "path": "/介质/切换",
+    "body": {
+      "media_id": 2
+    }
+  },
+  "status": 200,
+  "data": {
+    "id": 2,
+    "name": "副卡",
+    "data_count": 8,
+    "spare_count": 3,
+    "active": "是",
+    "frozen": "否"
+  }
+}

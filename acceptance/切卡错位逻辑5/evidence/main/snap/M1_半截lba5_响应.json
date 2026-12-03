@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-02T21:25:27Z",
+  "phase": "M1-主卡半截制造逻辑5",
+  "note": "主卡半截制造错位在途",
+  "request": {
+    "method": "POST",
+    "path": "/读写/半截",
+    "body": {
+      "lba": 5,
+      "payload": "切卡错位逻辑5"
+    }
+  },
+  "status": 200,
+  "data": {
+    "media_id": 1,
+    "lba": 5,
+    "phys_no": 13,
+    "generation": 2,
+    "align": "错位",
+    "kind": "落空",
+    "payload": "",
+    "wear": 0,
+    "soft_hits": 0
+  }
+}

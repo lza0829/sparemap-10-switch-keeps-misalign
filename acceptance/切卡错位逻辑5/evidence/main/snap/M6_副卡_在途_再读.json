@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-02T21:25:28Z",
+  "phase": "M6-副卡在途再读",
+  "note": "页序：在途再读",
+  "request": {
+    "method": "GET",
+    "path": "/在途",
+    "body": null
+  },
+  "status": 200,
+  "data": []
+}

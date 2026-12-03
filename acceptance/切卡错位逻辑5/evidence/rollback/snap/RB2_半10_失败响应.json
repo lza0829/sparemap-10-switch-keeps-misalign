@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-02T21:25:38Z",
+  "phase": "RB-半10失败",
+  "note": "水位切卡半10失败：备块已尽，映射未改",
+  "request": {
+    "method": "POST",
+    "path": "/读写/半截",
+    "body": {
+      "lba": 10,
+      "payload": "半10"
+    }
+  },
+  "status": 409,
+  "data": {
+    "detail": "备块已尽，映射未改"
+  }
+}

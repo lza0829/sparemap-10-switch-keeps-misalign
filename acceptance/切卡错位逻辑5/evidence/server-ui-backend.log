@@ -1,0 +1,30 @@
+INFO:     Started server process [2665]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12726 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39902 - "GET /api/%E5%81%A5%E5%BA%B7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39912 - "GET /api/%E7%9B%98%E9%9D%A2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39914 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33474 - "GET /api/%E5%9C%A8%E9%80%94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33484 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33494 - "POST /api/%E4%BB%8B%E8%B4%A8/%E5%88%87%E6%8D%A2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33504 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33510 - "GET /api/%E5%9C%A8%E9%80%94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33514 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33518 - "GET /api/%E5%9C%A8%E9%80%94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33534 - "GET /api/%E6%98%A0%E5%B0%84 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33542 - "POST /api/%E8%AF%BB%E5%86%99/%E5%86%99%E5%85%A5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33548 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33048 - "POST /api/%E4%BB%8B%E8%B4%A8/%E5%88%87%E6%8D%A2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33062 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33074 - "GET /api/%E5%9C%A8%E9%80%94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33076 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33082 - "GET /api/%E5%9C%A8%E9%80%94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33090 - "GET /api/%E6%98%A0%E5%B0%84 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33104 - "GET /api/%E6%A0%B8%E8%AF%BB HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33116 - "POST /api/%E6%A0%B8%E8%AF%BB/%E5%88%B7%E6%96%B0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33130 - "GET /api/%E7%9B%98%E9%9D%A2 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2665]

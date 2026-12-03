@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-02T21:25:38Z",
+  "phase": "RB-耗备-半截lba8",
+  "note": "",
+  "request": {
+    "method": "POST",
+    "path": "/读写/半截",
+    "body": {
+      "lba": 8,
+      "payload": "耗备8"
+    }
+  },
+  "status": 200,
+  "data": {
+    "media_id": 1,
+    "lba": 8,
+    "phys_no": 15,
+    "generation": 2,
+    "align": "错位",
+    "kind": "落空",
+    "payload": "",
+    "wear": 0,
+    "soft_hits": 0
+  }
+}

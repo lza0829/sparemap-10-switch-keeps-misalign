@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-02T21:25:28Z",
+  "phase": "M7-切回主卡",
+  "note": "",
+  "request": {
+    "method": "POST",
+    "path": "/介质/切换",
+    "body": {
+      "media_id": 1
+    }
+  },
+  "status": 200,
+  "data": {
+    "id": 1,
+    "name": "主存卡",
+    "data_count": 12,
+    "spare_count": 4,
+    "active": "是",
+    "frozen": "否"
+  }
+}

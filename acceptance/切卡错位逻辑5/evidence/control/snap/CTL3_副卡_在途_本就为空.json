@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-02T21:25:23Z",
+  "phase": "对照-副卡当下在途",
+  "note": "无错位对照：切到副卡当下以实时列表为准",
+  "request": {
+    "method": "GET",
+    "path": "/在途",
+    "body": null
+  },
+  "status": 200,
+  "data": []
+}

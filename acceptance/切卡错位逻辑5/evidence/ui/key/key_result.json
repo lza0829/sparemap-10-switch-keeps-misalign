@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-02T21:25:57Z",
+  "base": "http://127.0.0.1:41761",
+  "shots": [
+    "evidence/ui/key/shots/KEY-00-切前-主卡在途-逻辑5.png",
+    "evidence/ui/key/shots/KEY-01-切到副卡当下-在途为空-截屏口径.png",
+    "evidence/ui/key/shots/KEY-02-副卡映射-8行.png",
+    "evidence/ui/key/shots/KEY-03-切回主卡-逻辑5仍在-验收格.png",
+    "evidence/ui/key/shots/KEY-04-切回主卡-映射12行.png"
+  ],
+  "asserts": [
+    {
+      "id": "00",
+      "name": "切前主卡在途唯一行=5/13/2/错位",
+      "ok": true,
+      "detail": "['5', '13', '2', '错位']"
+    },
+    {
+      "id": "01",
+      "name": "★切到副卡当下在途0行+空态文案（听原卡）",
+      "ok": true,
+      "detail": "rows=0 empty=True text='在途\\n\\n现在没有错位的映射。\\n\\n逻辑号\\t物理号\\t代次\\t对齐'"
+    },
+    {
+      "id": "02",
+      "name": "副卡映射只显示副卡8行",
+      "ok": true,
+      "detail": "rows=8"
+    },
+    {
+      "id": "03",
+      "name": "★切回主卡后逻辑5错位仍在且逐格一致=5/13/2/错位",
+      "ok": true,
+      "detail": "['5', '13', '2', '错位']"
+    },
+    {
+      "id": "04",
+      "name": "切回主卡映射过滤显示12行",
+      "ok": true,
+      "detail": "rows=12"
+    }
+  ],
+  "all_ok": true
+}

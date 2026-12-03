@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-02T21:25:38Z",
+  "phase": "RB-坏id切卡失败",
+  "note": "切换失败回退：介质不在",
+  "request": {
+    "method": "POST",
+    "path": "/介质/切换",
+    "body": {
+      "media_id": 999
+    }
+  },
+  "status": 404,
+  "data": {
+    "detail": "介质不在"
+  }
+}

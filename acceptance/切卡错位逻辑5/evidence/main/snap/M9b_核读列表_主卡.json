@@ -1,0 +1,117 @@
+{
+  "captured_at": "2026-12-02T21:25:28Z",
+  "phase": "M9b-核读列表",
+  "note": "",
+  "request": {
+    "method": "GET",
+    "path": "/核读",
+    "body": null
+  },
+  "status": 200,
+  "data": [
+    {
+      "id": 13,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 11,
+      "projection": "物11·对齐·主11",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 12,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 10,
+      "projection": "物10·对齐·主10",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 11,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 9,
+      "projection": "物9·对齐·主9",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 10,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 8,
+      "projection": "物8·对齐·主8",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 9,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 7,
+      "projection": "物7·对齐·主7",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 8,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 6,
+      "projection": "物6·对齐·主6",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 7,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 5,
+      "projection": "物13·错位·空",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 6,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 4,
+      "projection": "物4·对齐·主4",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 5,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 3,
+      "projection": "物3·对齐·主3",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 4,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 2,
+      "projection": "物12·对齐·迁后2",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 3,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 1,
+      "projection": "物1·对齐·主1",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 2,
+      "media_id": 1,
+      "kind": "册面",
+      "ref_id": 0,
+      "projection": "物0·对齐·主0",
+      "at": "2026-12-02T21:25:28Z"
+    },
+    {
+      "id": 1,
+      "media_id": 1,
+      "kind": "半截",
+      "ref_id": 5,
+      "projection": "物5有字节·物13空",
+      "at": "2026-12-02T21:25:27Z"
+    }
+  ]
+}

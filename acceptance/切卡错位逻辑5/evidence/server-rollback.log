@@ -1,0 +1,24 @@
+INFO:     Started server process [2527]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12723 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34856 - "GET /api/%E5%81%A5%E5%BA%B7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E8%AF%BB%E5%86%99/%E5%8D%8A%E6%88%AA HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E8%AF%BB%E5%86%99/%E5%8D%8A%E6%88%AA HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E8%AF%BB%E5%86%99/%E5%8D%8A%E6%88%AA HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E8%AF%BB%E5%86%99/%E5%8D%8A%E6%88%AA HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E4%BB%8B%E8%B4%A8/%E5%88%87%E6%8D%A2 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E4%BB%8B%E8%B4%A8/%E5%88%87%E6%8D%A2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "GET /api/%E5%9C%A8%E9%80%94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "POST /api/%E4%BB%8B%E8%B4%A8/%E5%88%87%E6%8D%A2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34858 - "GET /api/%E4%BB%8B%E8%B4%A8/%E5%BD%93%E5%89%8D HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2527]

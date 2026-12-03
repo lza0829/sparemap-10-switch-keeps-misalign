@@ -1,0 +1,56 @@
+{
+  "id": "GREEN-真实服务逐卡对拍",
+  "walk": [
+    {
+      "step": "拉起后当前=主存卡",
+      "current": "主存卡",
+      "inflight": [
+        {
+          "id": 6,
+          "media_id": 1,
+          "lba": 5,
+          "phys_no": 13,
+          "generation": 2,
+          "align": "错位"
+        }
+      ],
+      "ok": true,
+      "report": "GREEN 当前卡=主存卡(id=1) 在途 1 行，与归属台账一致：[逻5→物13·第2代·错位(media1)]"
+    },
+    {
+      "step": "切到副卡当下",
+      "current": "副卡",
+      "inflight": [
+        {
+          "id": 16,
+          "media_id": 2,
+          "lba": 3,
+          "phys_no": 8,
+          "generation": 2,
+          "align": "错位"
+        }
+      ],
+      "ok": true,
+      "report": "GREEN 当前卡=副卡(id=2) 在途 1 行，与归属台账一致：[逻3→物8·第2代·错位(media2)]"
+    },
+    {
+      "step": "切回主卡",
+      "current": "主存卡",
+      "inflight": [
+        {
+          "id": 6,
+          "media_id": 1,
+          "lba": 5,
+          "phys_no": 13,
+          "generation": 2,
+          "align": "错位"
+        }
+      ],
+      "ok": true,
+      "report": "GREEN 当前卡=主存卡(id=1) 在途 1 行，与归属台账一致：[逻5→物13·第2代·错位(media1)]"
+    }
+  ],
+  "db_partition_ok": true,
+  "db_findings": [],
+  "all_ok": true
+}

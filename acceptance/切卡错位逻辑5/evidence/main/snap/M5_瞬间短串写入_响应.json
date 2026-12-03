@@ -1,0 +1,25 @@
+{
+  "captured_at": "2026-12-02T21:25:27Z",
+  "phase": "M5-切换瞬间插入短串写入",
+  "note": "切换瞬间插入读写：短串，必须落在副卡",
+  "request": {
+    "method": "POST",
+    "path": "/读写/写入",
+    "body": {
+      "lba": 0,
+      "payload": "短串A1"
+    }
+  },
+  "status": 200,
+  "data": {
+    "media_id": 2,
+    "lba": 0,
+    "phys_no": 0,
+    "generation": 1,
+    "align": "对齐",
+    "kind": "在用",
+    "payload": "短串A1",
+    "wear": 1,
+    "soft_hits": 0
+  }
+}

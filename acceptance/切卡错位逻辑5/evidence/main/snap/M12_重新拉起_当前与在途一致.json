@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-02T21:25:33Z",
+  "phase": "M12-重启后在途",
+  "note": "",
+  "request": {
+    "method": "GET",
+    "path": "/在途",
+    "body": null
+  },
+  "status": 200,
+  "data": [
+    {
+      "id": 6,
+      "media_id": 1,
+      "lba": 5,
+      "phys_no": 13,
+      "generation": 2,
+      "align": "错位"
+    }
+  ]
+}

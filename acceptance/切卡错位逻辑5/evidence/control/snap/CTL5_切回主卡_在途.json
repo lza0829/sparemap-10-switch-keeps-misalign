@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-02T21:25:23Z",
+  "phase": "对照-切回主卡在途",
+  "note": "",
+  "request": {
+    "method": "GET",
+    "path": "/在途",
+    "body": null
+  },
+  "status": 200,
+  "data": []
+}
